@@ -20,6 +20,18 @@ My goal is to bridge rigorous engineering and mathematical training with financi
 ---
 
 <div align="center">
+<h2>📂 Projects</h2>
+</div>
+
+| Project | Description | Stack |
+|---|---|---|
+| [**trading-dashboard**](https://github.com/GautierKerdiles/trading-dashboard) | Interactive trading dashboard — live IBKR connection, options pricer (BS/Black-76/SABR), Greeks & carry analysis (Barth formulas), market intelligence, strike finder | Python, Streamlit, ib_insync, Plotly |
+| [**eur-swaptions-carry**](https://github.com/GautierKerdiles/eur-swaptions-carry) | EUR swaptions carry strategies (SS vs CS) under historical rate & vol shocks — Bachelier pricing, P&L decomposition, stress-testing on Bloomberg data | Python, NumPy, SciPy, Bloomberg |
+| [**pca-swap-rates**](https://github.com/GautierKerdiles/pca-swap-rates) | PCA-based mean-reversion and trend strategies on the EUR swap curve — eigenvector stability analysis, Sharpe-adaptive combination, Bloomberg transaction costs | Python, NumPy, pandas, Bloomberg |
+
+---
+
+<div align="center">
 <h2>🧠 Skills</h2>
 </div>
 
